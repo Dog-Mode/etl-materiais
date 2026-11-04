@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+# Source spreadsheets and generated outputs never enter git.
+data/
+*.sqlite
+*.sqlite-journal
